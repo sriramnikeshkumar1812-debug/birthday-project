@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Summu ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="passwordScreen" class="screen active">
+
+    <div class="main-container">
+
+        <div class="left-side">
+
+            <img src="photo.png" class="photo-frame">
+
+        </div>
+
+        <div class="right-side">
+
+            <div class="title">
+                ENTER PASSWORD ❤️
+            </div>
+
+            <div class="password-boxes">
+
+                <div class="box" id="b1"></div>
+                <div class="box" id="b2"></div>
+                <div class="box" id="b3"></div>
+                <div class="box" id="b4"></div>
+
+            </div>
+
+            <div class="keypad">
+
+                <button class="key" onclick="press(1)">1</button>
+                <button class="key" onclick="press(2)">2</button>
+                <button class="key" onclick="press(3)">3</button>
+
+                <button class="key" onclick="press(4)">4</button>
+                <button class="key" onclick="press(5)">5</button>
+                <button class="key" onclick="press(6)">6</button>
+
+                <button class="key" onclick="press(7)">7</button>
+                <button class="key" onclick="press(8)">8</button>
+                <button class="key" onclick="press(9)">9</button>
+
+            </div>
+
+            <button class="next-btn" onclick="checkPassword()">
+                NEXT ❤️
+            </button>
+
+            <div id="message"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- VIDEO SCREEN -->
+
+<div id="videoScreen" class="screen">
+
+    <h1 class="birthday-heading">
+        HAPPY BIRTHDAY SUMMU ❤️
+    </h1>
+
+    <video id="birthdayVideo" autoplay muted>
+
+        <source src="birthday_video.mp4" type="video/mp4">
+
+    </video>
+
+    <button class="video-next-btn" onclick="showGiftScreen()">
+        NEXT ❤️
+    </button>
+
+</div>
+
+<!-- GIFT SCREEN -->
+
+<div id="giftScreen" class="screen">
+
+    <h1 class="gift-title">
+        GIFTS FOR YOU ❤️
+    </h1>
+
+    <div class="gifts">
+
+        <div class="gift-box" onclick="openGift1()">
+            🎁
+        </div>
+
+        <div class="gift-box" onclick="openGift2()">
+            🎁
+        </div>
+
+        <div class="gift-box" onclick="openGift3()">
+            🎁
+        </div>
+
+    </div>
+
+    <button 
+        id="finalNextBtn"
+        onclick="showSurpriseScreen()"
+    >
+        NEXT ❤️
+    </button>
+
+</div>
+
+<!-- FIRST GIFT -->
+
+<div id="gift1Screen" class="screen">
+
+    <h1 class="wish-heading">
+        MAKE A WISH ✨
+    </h1>
+
+    <video id="cakeVideo" controls>
+
+        <source src="cake.mp4" type="video/mp4">
+
+    </video>
+
+    <button class="video-next-btn" onclick="backToGifts()">
+        BACK ❤️
+    </button>
+
+</div>
+
+<!-- SECOND GIFT -->
+
+<div id="gift2Screen" class="screen">
+
+    <img src="photo2.png" class="gift-photo">
+
+    <button class="video-next-btn" onclick="backToGifts()">
+        BACK ❤️
+    </button>
+
+</div>
+
+<!-- THIRD GIFT -->
+
+<div id="gift3Screen" class="screen">
+
+    <img src="photo3.png" class="love-photo">
+
+    <div class="love-text">
+
+        You make everything feel special ❤️
+        <br><br>
+
+        Thank you for every smile ✨
+        <br>
+
+        every laugh 💖
+        <br>
+
+        and every beautiful memory 🥰
+        <br><br>
+
+        Happy Birthday Special One ❤️
+
+    </div>
+
+    <button class="video-next-btn" onclick="backToGifts()">
+        BACK ❤️
+    </button>
+
+</div>
+
+<!-- SURPRISE SCREEN -->
+
+<div id="surpriseScreen" class="screen">
+
+    <h1 class="surprise-text">
+        FINAL SURPRISE ❤️
+    </h1>
+
+    <button class="open-btn" onclick="openFinalSurprise()">
+        OPEN 🎉
+    </button>
+
+</div>
+
+<!-- FINAL VIDEO -->
+
+<div id="finalVideoScreen" class="screen">
+
+    <button 
+        id="playBtn"
+        class="open-btn"
+        onclick="playFinalVideo()"
+    >
+        PLAY VIDEO 🎬
+    </button>
+
+    <video id="finalVideo" controls>
+
+        <source src="final.mp4" type="video/mp4">
+
+    </video>
+
+    <button 
+        id="endBtn"
+        class="video-next-btn"
+        onclick="showEndMessage()"
+    >
+        NEXT ❤️
+    </button>
+
+</div>
+
+<!-- END SCREEN -->
+
+<div id="endScreen" class="screen">
+
+    <div class="love-text">
+
+        Thank You For Spending Time With Me ❤️
+        <br><br>
+
+        Be Happy Raa ✨💖🥰
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
